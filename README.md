@@ -1,4 +1,4 @@
-# The page for my modpack: [neOptimized]()
+# The page for my modpack: [neOptimized](https://modrinth.com/project/neoptimized)
 ## My performance+QOL modpack for neoforge.
 
 I created this because of the lack of a good client-side QOL and Optiization mod on neoforge.
